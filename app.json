@@ -38,6 +38,12 @@
             "backgroundColor": "#000000"
           }
         }
+      ],
+      [
+        "expo-av",
+        {
+          "microphonePermission": "This app needs access to the microphone to intake conversations."
+        }
       ]
     ],
     "experiments": {
